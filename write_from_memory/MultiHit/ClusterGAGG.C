@@ -23,6 +23,7 @@ void ClusterGAGG()
     TClusterGAGGData *cg = nullptr;
     tree->SetBranchAddress("ClusterGAGG", &cg);
 
+    //这四个量也可以放到for循环中进行初始化，参考ClusterGAGG2.C
     Double_t EventID =0;
     std::vector<Double_t> ClusterGAGGEnergy;
     std::vector<Double_t> DeltaEGAGGEnergy;
