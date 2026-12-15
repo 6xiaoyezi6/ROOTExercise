@@ -38,11 +38,14 @@ class Detector{
 
 int main()
 {
-    Detector detector;
-    Bool_t success = detector.Reconstrcut(10.0, 20.0);
+    Detector *detector = new Detector();
+    Bool_t success = detector->Reconstruct(10.0, 20.0);
 
     std::cout << success << std::endl;
-    std::cout << detector.Energy <<std::endl;
-    
+    std::cout << detector->Energy << std::endl;
+
+    delete detector;
+    detector = nullptr;
+
     return 0;
 }
